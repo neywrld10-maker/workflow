@@ -1,0 +1,14 @@
+{
+  "name": "Transfer to After Effects",
+  "id": "transfer-ae-bridge",
+  "api": "1.0.0",
+  "main": "code.js",
+  "ui": "ui.html",
+  "editorType": ["figma"],
+  "capabilities": [],
+  "networkAccess": {
+    "allowedDomains": ["none"],
+    "devAllowedDomains": ["*"],
+    "reasoning": "Sends layer data to the local Transfer desktop app running on the user's machine during development."
+  }
+}
